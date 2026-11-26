@@ -1,0 +1,8 @@
+# 构建产物
+build/
+
+# macOS 系统文件
+.DS_Store
+
+# 本地编辑器配置
+.vscode/
