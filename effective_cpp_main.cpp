@@ -4,6 +4,7 @@
 #include <cstring>
 #include <string>
 #include <cstddef>
+#include <memory>
 #include "Widget.h"
 using namespace std;
 
@@ -491,4 +492,4 @@ const void ConstUsageExam(){
     int * const p2 = &a;
     // p2++;
     *p2 = 12; 
-} 
+}
