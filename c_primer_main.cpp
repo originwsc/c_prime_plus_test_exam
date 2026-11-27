@@ -21,8 +21,10 @@ int power(int a,int b){
     }
     return res;
 }
+#define FORMAT "%s! C is cool!\n"
+int c_primer_main(void ){
 
-int main222(void ){
+
     // int ival = 0x12345678;
     // float fval = 1234.0f;
     // int *pval = &ival;
@@ -106,5 +108,38 @@ int main222(void ){
     printf("p = %d 0x%x\n",*p,*p);
     int res = power(3,19);
     printf("res = %d\n",res);
+    //printf 和sacnf的格式化输入输出控制
+    //%6.4d
+    //%o
+    // %2c
+    // %+f
+    // %-7.5c
+    //
+    //sacnf()
+    //%d 
+    //%f %E
+    float exponment;
+    // scanf("%E",&exponment);
+    // printf("exponment = %E\n",exponment);
+    char firstName[30];
+    char lastName[30];
+
+    // scanf("%s %s",firstName,lastName);
+    // printf("firstName = %+*s, lastName = %+*s\n" ,strlen(firstName),firstName,strlen(lastName),lastName);
+    // printf("firstName = %+*d, lastName = %+*d\n",strlen(firstName),strlen(firstName),strlen(lastName),strlen(lastName));
+    // printf("firstName = %-*s, lastName = %-*s\n" ,strlen(firstName),firstName,strlen(lastName),lastName);
+    // printf("firstName = %-*d, lastName = %-*d\n",strlen(firstName),strlen(firstName),strlen(lastName),strlen(lastName));
+    
+    // %s %d
+    // %d
+    //
+    // printf("res = %lu\n",((12+6)/2*3));
+    // int yy,xx;
+    // yy = xx =(5+3)/4;
+    // yy = 3+2*(xx=7/2);
+    // while(xx<60)
+    //     yy = 1/xx;
+    //     printf("%d ",yy);
+    printf(FORMAT,FORMAT);
     return 0;
 }   
